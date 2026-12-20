@@ -293,7 +293,7 @@ input:user-invalid, select:user-invalid, textarea:user-invalid {
 
 .option:has(input:checked) {
   border-color: #333333;
-  background-color: #fffffff;
+  background-color: #ffffff;
   box-shadow: inset 0 0 0 1px #46523a;
 }
 
